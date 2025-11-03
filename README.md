@@ -8,3 +8,4 @@ If you want to contribute, please refer to the [contributing guidelines](./CONTR
 
 - [Info](doc/Info.md)
 - [Cypress tests](doc/Cypress.md)
+"### Note from contributor\nImproved documentation for new contributors." 
